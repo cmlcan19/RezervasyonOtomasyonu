@@ -1,0 +1,70 @@
+📌 Proje Hakkında
+
+Bu proje, Nesne Yönelimli Programlama dersi kapsamında geliştirilmiş bir JavaFX tabanlı salon rezervasyon otomasyonudur.
+Amaç, yetkili kullanıcı girişinden sonra salon türü ve kişi sayısını seçerek uygun düzeni oluşturmak, rezervasyon işlemlerini yönetmek ve kullanıcıya interaktif bir deneyim sağlamaktır.
+
+🛠 Kullanılan Teknolojiler
+
+Java (JavaFX)
+
+OOP (Nesne Yönelimli Programlama)
+
+FXML (JavaFX UI tanımları)
+
+📂 Proje Yapısı
+
+Proje toplam 7 class ve 2 FXML dosyasından oluşmaktadır:
+
+RezervasyonApplication → Ana sınıf, uygulamayı başlatır.
+
+Controller → Kullanıcı girişi (username/password) kontrolü.
+
+RezervasyonController → Salon seçimi, kişi sayısı girişi, hata kontrolleri ve masa oluşturma.
+
+SalonApp → Salon nesnelerinin oluşturulması ve listelenmesi.
+
+SinemaSalonu → Salon türlerinden biri.
+
+KonferansSalonu → Salon türlerinden biri.
+
+Salon → Ortak özelliklerin tanımlandığı temel sınıf.
+
+login.fxml → Kullanıcı giriş ekranı.
+
+rezervasyon-view.fxml → Rezervasyon ekranı.
+
+🔑 Özellikler
+
+Kullanıcı Girişi: Doğru kullanıcı adı/şifre ile sisteme giriş.
+
+Salon Seçimi: Konferans veya Sinema salonu seçimi.
+
+Kişi Sayısı Kontrolü: Geçersiz girişlerde hata mesajı.
+
+Masa Durumu:
+
+Başlangıçta yeşil → “Müsait”
+
+Rezervasyon sonrası kırmızı → İsim/Soyisim atanır.
+
+Hata Yönetimi: Yanlış giriş, çoklu seçim veya eksik seçimlerde uyarı mesajı.
+
+Çıkış Butonu: Uygulamadan güvenli çıkış.
+
+🚀 Çalıştırma
+
+JavaFX destekli bir IDE (IntelliJ IDEA / Eclipse) ile projeyi açın.
+
+RezervasyonApplication sınıfını çalıştırın.
+
+İlk ekranda kullanıcı adı ve şifre girerek sisteme giriş yapın.
+
+Salon türü ve kişi sayısını seçip rezervasyon işlemlerini gerçekleştirin.
+
+🎯 Öğrenim Çıktıları
+
+Nesne yönelimli programlama prensiplerini uygulama
+
+JavaFX ile GUI geliştirme
+
+Hata yönetimi ve kullanıcı deneyimi tasarımı
